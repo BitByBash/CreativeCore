@@ -1,0 +1,51 @@
+name: CreativeCore
+main: com.bitbybash.creativecore.CreativeCorePlugin
+version: 1.0.0
+authors:
+  - BitByBash
+website: https://github.com/bitbybash/creativecore
+description: CreativeCore core plugin for creative servers.
+api-version: 1.13
+commands:
+  gamemode:
+    description: Change your own gamemode.
+    usage: /<command> <survival|creative|adventure|spectator|0|1|2|3>
+    aliases: [gm]
+  help:
+    description: Show CreativeCore commands and server contact info.
+    usage: /help
+  give:
+    description: Give yourself an item.
+    usage: /<command> <item> [amount]
+  summon:
+    description: Summon an entity at your location.
+    usage: /<command> <entity>
+  time:
+    description: Set the current world time.
+    usage: /<command> <day|night|0|6000|12000|18000>
+  nick:
+    description: Set your nickname with color codes.
+    usage: /<command> <name>
+  chatcolor:
+    description: Set your chat color.
+    usage: /<command> <color codes>
+  report:
+    description: Submit a report to the log.
+    usage: /<command> <message>
+  tpa:
+    description: Request teleport to another player.
+    usage: /<command> <player>
+  tpaccept:
+    description: Accept a teleport request.
+  setspawn:
+    description: Set the server spawn location.
+    usage: /<command>
+  spawn:
+    description: Teleport to spawn.
+  clear:
+    description: Clear your own inventory.
+    usage: /<command>
+permissions:
+  creativecore.setspawn:
+    description: Allows using /setspawn
+    default: op

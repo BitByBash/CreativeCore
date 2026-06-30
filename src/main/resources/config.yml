@@ -1,0 +1,13 @@
+antiPvp: true
+spawnRadius: 20
+spawn:
+  world: world
+  x: 0.0
+  y: 64.0
+  z: 0.0
+  yaw: 0.0
+  pitch: 0.0
+defaultChatColor: "&f"
+messagePrefix: "&c[CreativeCore] "
+serverContact: ""
+helpHeader: "CreativeCore Help"
